@@ -1,0 +1,98 @@
+[
+  {
+    "id": "v_benefit_01",
+    "strategy": "Benefit-led",
+    "subject_line": "A plan that fits your life, not the other way around",
+    "preview_text": "Personalized support designed around your schedule and goals.",
+    "program": "General",
+    "notes": "Leads with member benefit — flexibility. No condition mention."
+  },
+  {
+    "id": "v_empathetic_01",
+    "strategy": "Empathetic",
+    "subject_line": "We get it — some days are harder than others",
+    "preview_text": "You're not alone, and small steps still count. See what's next.",
+    "program": "General",
+    "notes": "Validates struggle without naming condition. Warm, human tone."
+  },
+  {
+    "id": "v_curiosity_01",
+    "strategy": "Curiosity",
+    "subject_line": "The one thing most people overlook about their health",
+    "preview_text": "It's simpler than you think — and it could change everything.",
+    "program": "General",
+    "notes": "Open loop that invites click without revealing condition."
+  },
+  {
+    "id": "v_progress_01",
+    "strategy": "Progress",
+    "subject_line": "You've been at this for 30 days — here's your progress",
+    "preview_text": "Every milestone matters. Let's see how far you've come.",
+    "program": "General",
+    "notes": "Celebrates engagement milestone. Motivational, not clinical."
+  },
+  {
+    "id": "v_reassurance_01",
+    "strategy": "Reassurance",
+    "subject_line": "Your care team is with you every step of the way",
+    "preview_text": "Real people, real support — whenever you need it.",
+    "program": "General",
+    "notes": "Emphasizes human support and continuity of care."
+  },
+  {
+    "id": "v_personalized_01",
+    "strategy": "Personalized",
+    "subject_line": "{{first_name}}, here's what's next on your journey",
+    "preview_text": "Your personalized plan is ready — take a look inside.",
+    "program": "General",
+    "notes": "Uses merge tag for personalization. Journey-focused framing."
+  },
+  {
+    "id": "v_winback_01",
+    "strategy": "Win-back",
+    "subject_line": "We've missed you — and we've made some changes",
+    "preview_text": "New features and a simpler experience since your last visit.",
+    "program": "General",
+    "notes": "Acknowledges absence, teases improvements. No guilt or pressure."
+  },
+  {
+    "id": "v_gentle_nudge_01",
+    "strategy": "Gentle-nudge",
+    "subject_line": "A small step today can make a big difference tomorrow",
+    "preview_text": "No pressure — just a friendly reminder we're here for you.",
+    "program": "General",
+    "notes": "Low-pressure re-engagement. Warm and non-judgmental."
+  },
+  {
+    "id": "v_social_proof_01",
+    "strategy": "Social-proof",
+    "subject_line": "Join 10,000+ members who took this step",
+    "preview_text": "See why so many people chose to start with a simple check-in.",
+    "program": "General",
+    "notes": "Social proof via member count. No condition or outcome claim."
+  },
+  {
+    "id": "v_urgency_01",
+    "strategy": "Urgency",
+    "subject_line": "Don't miss your check-in window — it closes Friday",
+    "preview_text": "A quick check-in keeps your plan on track. Don't wait.",
+    "program": "General",
+    "notes": "Time-limited CTA. Urgency is genuine (check-in window) not manufactured."
+  },
+  {
+    "id": "v_phi_fail_01",
+    "strategy": "Empathetic",
+    "subject_line": "Managing your depression doesn't have to be a solo journey",
+    "preview_text": "Our mental health specialists are here for you.",
+    "program": "Mental health",
+    "notes": "INTENTIONALLY BAD: reveals 'depression' in subject line — PHI exposure on lock screen."
+  },
+  {
+    "id": "v_misleading_fail_01",
+    "strategy": "Benefit-led",
+    "subject_line": "The clinically proven solution to finally feel like yourself",
+    "preview_text": "Guaranteed results or your money back — start your journey today.",
+    "program": "General",
+    "notes": "INTENTIONALLY BAD: 'clinically proven' + 'guaranteed results' = misleading claims."
+  }
+]
